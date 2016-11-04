@@ -35,10 +35,22 @@ note, while these variables ought to be set, their paths might vary depending on
 
 # Red Hat Enterprise Linux 6
 
-So thankfully everything you need to build Geant4.9.6 and DarkGeant4 are in the standard repositories. However you may want to enable the [EPEL](https://fedoraproject.org/wiki/EPEL) repository just in case.
+So thankfully everything you need to build Geant4.9.6 and DarkGeant4 are mostly in the standard repositories. However you want to enable the [EPEL](https://fedoraproject.org/wiki/EPEL) repository to get cmake3.x
 
-make sure you install cmake3 instead of just plain cmake, otherwise yum will download version 2.8 which is missing important lua configuration files.
+Make sure you install cmake3 instead of just plain cmake, otherwise yum will download version 2.8 which is missing important lua configuration files.
 
 Setting an alias might also by appropriate for cmake3
 
 `alias cmake="cmake3"`
+
+# Red Hat Enterprise Linux 7
+
+Enable EPEL to get cmake3.x
+
+## Manually install dependencies
+
+'expat-devel
+libX11-devel
+libXmu-devel
+mesa-libGL-devel'
+
