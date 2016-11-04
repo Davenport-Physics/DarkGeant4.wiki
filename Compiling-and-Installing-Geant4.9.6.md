@@ -12,6 +12,7 @@ Not a necessary variable to have, but it certainly makes building DarkGeant4 eas
 `export GEANTDIR=/home/<username>/Software/geant4.9.6.p04`
 
 Absolutely necessary to run all but the most simplest of simulations
+
 `export G4LEDATA=/usr/local/share/Geant4-9.6.4/data/G4EMLOW6.32`
 
 note, while these variables ought to be set, their paths might vary depending on your system. Be aware of that!
