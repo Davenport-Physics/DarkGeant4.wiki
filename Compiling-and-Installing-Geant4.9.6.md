@@ -49,8 +49,8 @@ Enable EPEL to get cmake3.x
 
 ## Manually install dependencies
 
-'expat-devel
+`expat-devel
 libX11-devel
 libXmu-devel
-mesa-libGL-devel'
+mesa-libGL-devel`
 
