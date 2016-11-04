@@ -45,7 +45,7 @@ Setting an alias might also by appropriate for cmake3
 
 # Red Hat Enterprise Linux 7
 
-Enable EPEL to get cmake3.x
+Enable [EPEL](https://fedoraproject.org/wiki/EPEL) to get cmake3.x
 
 ## Modifying your CMakeLists.txt file
 
