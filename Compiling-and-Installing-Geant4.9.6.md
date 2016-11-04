@@ -7,13 +7,20 @@
 
 ## Environment Variables
 
+### Absolutely Necessary
+
+`export G4LEDATA=/usr/local/share/Geant4-9.6.4/data/G4EMLOW6.32`
+
+### Helpful
 Not a necessary variable to have, but it certainly makes building DarkGeant4 easier to manage.
 
 `export GEANTDIR=/home/<username>/Software/geant4.9.6.p04`
 
-Absolutely necessary to run all but the most simplest of simulations
+### Might be necessary depending on your operating system (RHEL6)
 
-`export G4LEDATA=/usr/local/share/Geant4-9.6.4/data/G4EMLOW6.32`
+`export G4LEVELGAMMADATA=/usr/local/share/Geant4-9.6.4/data/PhotonEvaporation2.3`
+
+`export G4SAIDXSDATA=/usr/local/share/Geant4-9.6.4/data/G4SAIDDATA1.1`
 
 note, while these variables ought to be set, their paths might vary depending on your system. Be aware of that!
 
