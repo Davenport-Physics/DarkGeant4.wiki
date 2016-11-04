@@ -19,7 +19,7 @@
 
 `export G4LEDATA=/usr/local/share/Geant4-9.6.4/data/G4EMLOW6.32`
 
-### Might be necessary depending on your operating system (RHEL6)
+### Might be necessary depending on your operating system (RHEL6/7)
 
 `export G4LEVELGAMMADATA=/usr/local/share/Geant4-9.6.4/data/PhotonEvaporation2.3`
 
@@ -46,6 +46,16 @@ Setting an alias might also by appropriate for cmake3
 # Red Hat Enterprise Linux 7
 
 Enable EPEL to get cmake3.x
+
+## Modifying your CMakeLists.txt file
+
+Change this line
+
+`target_link_libraries(DarkGeant4 ${Geant4_LIBRARIES} ${LUA_LIBRARIES})`
+
+to
+
+`target_link_libraries(DarkGeant4 -lGLU -ldl ${Geant4_LIBRARIES} ${LUA_LIBRARIES})`
 
 ## Manually install dependencies
 
