@@ -24,4 +24,5 @@ So thankfully everything you need to build Geant4.9.6 and DarkGeant4 are in the 
 make sure you install cmake3 instead of just plain cmake, otherwise yum will download version 2.8 which is missing important lua configuration files.
 
 Setting an alias might also by appropriate for cmake3
+
 `alias cmake="cmake3"`
