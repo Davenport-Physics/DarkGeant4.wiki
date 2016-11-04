@@ -16,3 +16,12 @@ Absolutely necessary to run all but the most simplest of simulations
 `export G4LEDATA=/usr/local/share/Geant4-9.6.4/data/G4EMLOW6.32`
 
 note, while these variables ought to be set, their paths might vary depending on your system. Be aware of that!
+
+# Red Hat Enterprise Linux 6
+
+So thankfully everything you need to build Geant4.9.6 and DarkGeant4 are in the standard repositories. However you may want to enable the [EPEL](https://fedoraproject.org/wiki/EPEL) repository just in case.
+
+make sure you install cmake3 instead of just plain cmake, otherwise yum will download version 2.8 which is missing important lua configuration files.
+
+Setting an alias might also by appropriate for cmake3
+`alias cmake="cmake3"`
