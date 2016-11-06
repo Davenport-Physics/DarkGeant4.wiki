@@ -47,16 +47,6 @@ Setting an alias might also by appropriate for cmake3
 
 Enable [EPEL](https://fedoraproject.org/wiki/EPEL) to get cmake3.x
 
-## Modifying your CMakeLists.txt file
-
-Change this line
-
-`target_link_libraries(DarkGeant4 ${Geant4_LIBRARIES} ${LUA_LIBRARIES})`
-
-to
-
-`target_link_libraries(DarkGeant4 -lGLU -ldl ${Geant4_LIBRARIES} ${LUA_LIBRARIES})`
-
 ## Manually install dependencies
 
 `expat-devel
