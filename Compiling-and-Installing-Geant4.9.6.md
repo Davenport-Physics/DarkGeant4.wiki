@@ -19,8 +19,6 @@
 
 `export G4LEDATA=/usr/local/share/Geant4-9.6.4/data/G4EMLOW6.32`
 
-### Might be necessary depending on your operating system (RHEL6/7)
-
 `export G4LEVELGAMMADATA=/usr/local/share/Geant4-9.6.4/data/PhotonEvaporation2.3`
 
 `export G4SAIDXSDATA=/usr/local/share/Geant4-9.6.4/data/G4SAIDDATA1.1`
