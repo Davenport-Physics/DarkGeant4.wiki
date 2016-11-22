@@ -23,6 +23,8 @@
 
 `export G4SAIDXSDATA=/usr/local/share/Geant4-9.6.4/data/G4SAIDDATA1.1`
 
+`export G4RADIOACTIVEDATA=/usr/local/share/Geant4-9.6.4/data/RadioactiveDecay3.6`
+
 ### Helpful
 Not a necessary variable to have, but it certainly makes building DarkGeant4 easier to manage.
 
