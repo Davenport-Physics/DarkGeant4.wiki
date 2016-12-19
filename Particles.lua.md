@@ -2,11 +2,13 @@
 
 ### Variables
 
-* "Particle Name" = Name of Particle
+* "Particle Name" = Name of Particle.
 
-* E/c = Total Energy of particle
+* E/c = Total Energy of particle.
 
-* P_dimension = Momentum along a dimension
+* P_dimension = Momentum along a dimension.
+
+* dimension = Position of particle in a certain dimension.
 
 
 
