@@ -2,9 +2,9 @@
 
 ### Variables
 
-Total Energy of particle   -> E/c
+* E/c = Total Energy of particle
 
-Momentum along a dimension -> P_dimension
+* P_dimension = Momentum along a dimension
 
 
 
