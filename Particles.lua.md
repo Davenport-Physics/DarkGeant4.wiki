@@ -1,6 +1,10 @@
 # Suitable input format
 
-Note, comma's should be interpreted as tabs.
+Note:
+
+* E/c, P_x, P_y, P_z are in units of GeV/c
+
+* Comma's should be interpreted as tabs
 
 ## "Four Vector"
 
