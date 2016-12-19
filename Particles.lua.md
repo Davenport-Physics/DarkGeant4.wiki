@@ -1,5 +1,13 @@
 # Suitable input format
 
+### Variables
+
+Total Energy of particle   -> E/c
+
+Momentum along a dimension -> P_dimension
+
+
+
 Note:
 
 * E/c, P_x, P_y, P_z are in units of GeV/c
