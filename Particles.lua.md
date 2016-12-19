@@ -2,6 +2,8 @@
 
 ### Particle_File
 
+Should be set to a string
+
 ### Particle_File_Type
 
 # Tables
