@@ -2,6 +2,8 @@ Welcome to the DarkGeant4 wiki!
 
 # Users
 
+[Running a simulation](https://github.com/Davenport-Physics/DarkGeant4/wiki/Running-a-simulation)
+
 [Lua Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/Lua-Configuration)
 
 # Developers
