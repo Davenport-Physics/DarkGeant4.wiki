@@ -14,9 +14,21 @@ If this variable is nil, but Particle_File is not, the program will immediately 
 
 # Tables
 
-`Particle_Table = {}`
+`Particle_Table = { Particle_Name = "String",
+                    Particle_Position = {x, y, z} or function},
+                    Momentum_Direction = {x, y, z},
+                    Energy = E,
+                    Number_Of_Events = NumOfEvents }`
 
+* Particle_Name should be initialized as a string, to a known particle if the user did not specify a filetype with the "with name" modifier. PDG codes will be supported at a later date
 
+* Particle_Position should be initialized as either a vector with three components, whose components specify the position that each particle will be generated at a point in space, or a function that will generate a set amount of positions. The latter option can allow for positions to be randomized or allow particles to be distributed according to a certain distribution function. The user must provide this if they did not specify a filetype with the "with position" modifier.
+
+* Momentum_Direction should be initialized to a vector, if the user did not provide a filetype with momentum stored. Functions will be supported at a later date and upon request.
+
+* Energy must be specified if the user did not provide a filetype that stores momentum. It must be a double, and has units of GeV.
+
+* Number_Of_Events must be specified is the user did not provide a file. This variable must be an integer.
 
 # Suitable input format
 
