@@ -32,18 +32,18 @@ Note:
 
 * Comma's should be interpreted as tabs
 
-### "Four Vector"
+"Four Vector"
 
 `E/c, P_x, P_y, P_z`
 
-### "Four Vector, with name"
+"Four Vector, with name"
 
 `"Particle Name", E/c, P_x, P_y, P_z`
 
-### "Four Vector, with position"
+"Four Vector, with position"
 
 `E/c, P_x, P_y, P_z, x, y, z`
 
-### "Four Vector, with name, with position" or "Four Vector, with position, with name"
+"Four Vector, with name, with position" or "Four Vector, with position, with name"
 
 `"Particle Name", E/c, P_x, P_y, P_z, x, y, z`
