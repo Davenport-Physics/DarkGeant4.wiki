@@ -19,3 +19,8 @@ PhysicsList is a string type, which must be an acceptable physics list. Acceptab
 
 For more information on the physics list, see the [Geant4 Documentation](http://geant4.cern.ch/support/proc_mod_catalog/physics_lists/referencePL.shtml)
 
+`DarkGeantOutputFile = { Name = "Some String", Location = "Some String"}`
+
+Name is a string type that defines the file you want to outputted. If you do not provide a file, DarkGeant4 will halt.
+
+Location is a string type that defines the directory you wish the data to be outputted to. By default it is nil, and data will be outputted to the module directory.
