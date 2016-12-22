@@ -38,3 +38,8 @@ DarkGeant4 will expect there to be m Composite_Material_x tables, listed from Co
                           ...,
                           Component_g = {"Material", fractional_mass}}`
 
+* Density p ought to be a real number, of the actual density of this composite material. If no density is provided DarkGeant4 will compute the density automatically (version .5 and later)
+
+* Number_Of_Components g ought to specify the amount of component materials that this composite material will be composed of. g must be greater than or equal to 1 and must be an integer.
+
+* Component_x is a table, which two elements. The first element should be a string variable, whose value is a predefined material that **you have initialized**. The second element is a real number, whose value is between 0 and 1, and when all fractional masses are summed together, equal to one.
