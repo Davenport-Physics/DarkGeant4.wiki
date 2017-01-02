@@ -36,19 +36,19 @@ If this variable is nil, but Particle_File is not, the program will immediately 
 
 "Four Vector"
 
-`E/c, P_x, P_y, P_z`
+`Event#: E/c P_x P_y P_z`
 
 "Four Vector, with name"
 
-`"Particle Name", E/c, P_x, P_y, P_z`
+`Event#: "Particle Name" E/c P_x P_y P_z`
 
 "Four Vector, with position"
 
-`E/c, P_x, P_y, P_z, x, y, z`
+`Event#: E/c P_x P_y P_z x y z`
 
 "Four Vector, with name, with position" or "Four Vector, with position, with name"
 
-`"Particle Name", E/c, P_x, P_y, P_z, x, y, z`
+`Event#: "Particle Name" E/c P_x P_y P_z x y z`
 
 ### Variables
 
