@@ -13,6 +13,8 @@ While in the Geant4.9.6 working directory
 
 `cmake -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_OPENGL_X11=ON ../`
 
+If you come across errors during configuration, be sure to have dependencies installed. A list of dependencies can be found at the bottom of this page. Be mindful of differences in package names across various distributions
+
 ### Compilation
 
 `make -j<number of cpu cores>`
