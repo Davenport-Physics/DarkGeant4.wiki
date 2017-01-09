@@ -65,7 +65,9 @@ libxmu-dev
 mesa-common-dev
 mesa-util-extra
 libgl1-mesa-dev
-libglapi-mesa`
+libglapi-mesa
+libglu1-mesa-dev
+freeglut3-dev`
 
 ## Red Hat Enterprise Linux 7
 
