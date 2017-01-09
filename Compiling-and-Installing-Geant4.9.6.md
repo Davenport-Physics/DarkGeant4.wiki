@@ -59,6 +59,13 @@ Enable [EPEL](https://fedoraproject.org/wiki/EPEL) to get cmake3.x
 
 ## Ubuntu 16.04
 
+`libx11-dev
+libxmu-dev
+mesa-common-dev
+mesa-util-extra
+libgl1-mesa-dev
+libglapi-mesa`
+
 ## Red Hat Enterprise Linux 7
 
 `expat-devel
