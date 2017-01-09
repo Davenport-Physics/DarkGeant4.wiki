@@ -55,11 +55,11 @@ Setting an alias might also by appropriate for cmake3
 
 Enable [EPEL](https://fedoraproject.org/wiki/EPEL) to get cmake3.x
 
-### Manually install dependencies
+# Manually install dependencies
 
-# Ubuntu 16.04
+## Ubuntu 16.04
 
-# Red Hat Enterprise Linux 7
+## Red Hat Enterprise Linux 7
 
 `expat-devel
 libX11-devel
