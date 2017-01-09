@@ -25,6 +25,8 @@ If you come across errors during configuration, be sure to have dependencies ins
 
 ### Absolutely Necessary
 
+In your .bashrc under your home directory, append the followings to the end of the file.
+
 `export G4LEDATA=/usr/local/share/Geant4-9.6.4/data/G4EMLOW6.32`
 
 `export G4LEVELGAMMADATA=/usr/local/share/Geant4-9.6.4/data/PhotonEvaporation2.3`
