@@ -8,7 +8,9 @@
 While in the Geant4.9.6 working directory
 
 `mkdir build`
+
 `cd build`
+
 `cmake -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_OPENGL_X11=ON ../`
 
 ### Compilation
