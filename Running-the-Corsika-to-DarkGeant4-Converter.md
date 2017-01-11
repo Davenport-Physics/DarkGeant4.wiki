@@ -1,4 +1,4 @@
-# **Downloading and Running Corsika**
+# Downloading and Running Corsika
 
 To download Corsika, see https://www.ikp.kit.edu/corsika/79.php. Once downloaded, unpack it and install Corsika by running 
 
