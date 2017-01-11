@@ -4,7 +4,7 @@ To download Corsika, see https://www.ikp.kit.edu/corsika/79.php. Once downloaded
 
 ./coconut
 
-Choose the pertinent models for your simulation without any additional options. Once it's finished installing, in the /run subdirectory create a file 'myInputs' as the input data card for Corsika. This gives Corsika all the information and parameters for your simulation--number of showers, primary particle, primary energy range, etc. (See the Corsika documentation for all available keywords for the data card). Specify the keyword,
+Choose the pertinent models for your simulation without any additional options. Once it's finished installing, in the /run subdirectory create a file 'myInputs' as the input data card for Corsika. This gives Corsika all the information and parameters for your simulation--number of showers, primary particle, primary energy range, etc. (See the Corsika documentation for all available keywords for the data card) Specify the keyword,
 
 DIRECT      <DGeant4Dir>/scripts/corsika/
 
