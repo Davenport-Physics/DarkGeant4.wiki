@@ -6,7 +6,7 @@ To download Corsika, see https://www.ikp.kit.edu/corsika/79.php. Once downloaded
 
 Choose the pertinent models for your simulation without any additional options. Once it's finished installing, in the /run subdirectory create a file 'myInputs' as the input data card for Corsika. This gives Corsika all the information and parameters for your simulation--number of showers, primary particle, primary energy range, etc. (See the Corsika documentation for all available keywords for the data card) Specify the keyword,
 
-DIRECT      <DGeant4Dir>/scripts/corsika/
+DIRECT                               <DGeant4Dir>/scripts/corsika/
 
 This tells Corsika where to output the generated data. After installation, an executable binary file is generated into the run/ subdirectory. The name is composed of "corsika" followed by the version number, the system name, an underscore with the selected high energy hadronic interaction model, and an underscore with the selected low energy hadronic interaction model. To run Corsika, execute it with
 
