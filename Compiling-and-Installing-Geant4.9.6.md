@@ -74,7 +74,7 @@ freeglut3-dev`
 
 ## Red Hat Enterprise Linux 7
 
-`expat-devel
+`sudo yum install expat-devel
 libX11-devel
 libXmu-devel
 mesa-libGL-devel
