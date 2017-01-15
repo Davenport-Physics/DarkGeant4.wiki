@@ -6,6 +6,22 @@ DarkGeant4 is built and designed to be highly configurable and user centric. Thi
 
 It may be a good at this time to familiarize yourself with [these](https://github.com/Davenport-Physics/DarkGeant4/wiki/Lua-Configuration) four scripts.
 
+# Modules
+
+Early in the development of DarkGeant4 we decided that Lua scripts would be utilized to provide runtime configuration. This afforded us the ability to access a fully functioning programming language that provides things such as functions/subroutines, loops, primitive data types etc. Utilizing those features provides DarkGeant4 an previously unseen amount of flexibility in the information we're capable of generating and configuring.
+
+There are four Lua scripts found in the default /config directory. Further, there is a module directory where user defined directories reside. These user directories have their own set of Lua config files that are completely independent and separate from the default config and from other modules.
+
+To run a particle module at runtime, use the following argument
+
+`-module <module name>`
+
+** Example usage **
+
+Suppose we want to load the module JB with local path /config/module/JB. We would type the following command
+
+`./DarkGeant4 -module JB`
+
 # Directories included in DarkGeant4
 
 ### /src
