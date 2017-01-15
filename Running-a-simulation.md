@@ -2,7 +2,9 @@
 
 # Introduction
 
-DarkGeant4 is built and designed to be highly configurable and user centric, which is accomplished by the use of four different Lua scripts. At this point, it may be a good time to familiarize yourself with [these](https://github.com/Davenport-Physics/DarkGeant4/wiki/Lua-Configuration) four scripts.
+DarkGeant4 is built and designed to be highly configurable and user centric. This is accomplished by the use of four different Lua scripts that are designed to be human readable.
+
+It may be a good at this time to familiarize yourself with [these](https://github.com/Davenport-Physics/DarkGeant4/wiki/Lua-Configuration) four scripts.
 
 # Directories included in DarkGeant4
 
