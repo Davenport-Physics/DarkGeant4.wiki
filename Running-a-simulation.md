@@ -16,7 +16,7 @@ Running the following command will run the Lua scripts under /config
 
 `./DarkGeant4`
 
-Feel free to checkout the /config Lua scripts for documentation
+Feel free to checkout the /config Lua scripts for documentation.
 
 # Modules
 
