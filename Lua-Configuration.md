@@ -5,4 +5,4 @@
 
 ### [Material Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/Materials.lua)
 
-### [Primary Particle Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/Particles.lua)
+### [Event Generation Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/Particles.lua)
