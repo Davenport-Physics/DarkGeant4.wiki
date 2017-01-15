@@ -8,6 +8,8 @@ Welcome to the DarkGeant4 wiki!
 
 [Lua Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/Lua-Configuration)
 
+[CorsikaToDarkGeant4Converter](https://github.com/Davenport-Physics/DarkGeant4/wiki/Running-the-Corsika-to-DarkGeant4-Converter)
+
 # Developers
 
 [Forking and Pull Requests](https://github.com/Davenport-Physics/DarkGeant4/wiki/Forking-and-Pull-Requests)
