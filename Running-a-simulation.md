@@ -16,7 +16,7 @@ To run a particle module at runtime, use the following argument
 
 `-module <module name>`
 
-** Example usage **
+**Example usage**
 
 Suppose we want to load the module JB with local path /config/module/JB. We would type the following command
 
