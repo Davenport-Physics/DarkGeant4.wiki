@@ -1,16 +1,8 @@
 
-### Default Configuration
+###[Misc Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/Config.lua)
 
-[Config.lua](https://github.com/Davenport-Physics/DarkGeant4/wiki/Config.lua)
+### [Detector and World Volume Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/DetectorConfig.lua)
 
-### Detector and World Volume Configuration
+### [Material Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/Materials.lua)
 
-[DetectorConfig.lua](https://github.com/Davenport-Physics/DarkGeant4/wiki/DetectorConfig.lua)
-
-### Material Configuration
-
-[Materials.lua](https://github.com/Davenport-Physics/DarkGeant4/wiki/Materials.lua)
-
-### Primary Particle Configuration
-
-[Particles.lua](https://github.com/Davenport-Physics/DarkGeant4/wiki/Particles.lua)
+### [Primary Particle Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/Particles.lua)
