@@ -18,7 +18,7 @@ Running the following command will run the Lua scripts under /config
 
 Feel free to checkout the /config Lua scripts for documentation.
 
-You may also run the above command with the -vis runtime argument to see a Geant4 visualization
+You may also run the above command with the -vis runtime argument to see a visualization
 
 # Modules
 
