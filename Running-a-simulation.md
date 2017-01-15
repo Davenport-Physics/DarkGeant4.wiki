@@ -16,6 +16,8 @@ Running the following command will run the Lua scripts under /config
 
 `./DarkGeant4`
 
+Feel free to checkout the /config Lua scripts for documentation
+
 # Modules
 
 Early in the development of DarkGeant4 we decided that Lua scripts would be utilized to provide runtime configuration. This afforded us the ability to access a fully functioning programming language that provides things such as functions/subroutines, loops, primitive data types etc. Utilizing those features provides DarkGeant4 an previously unseen amount of flexibility in the information we're capable of generating and configuring.
