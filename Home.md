@@ -2,13 +2,13 @@ Welcome to the DarkGeant4 wiki!
 
 # Users
 
-## Preparation
+### Preparation
 
 [Compiling and Installing Geant4.9.6](https://github.com/Davenport-Physics/DarkGeant4/wiki/Compiling-and-Installing-Geant4.9.6)
 
 [Compiling, installing and basic DarkGeant4 use](https://github.com/Davenport-Physics/DarkGeant4/blob/master/README.md)
 
-## Utilizing DarkGeant4
+### Utilizing DarkGeant4
 
 [Running a simulation](https://github.com/Davenport-Physics/DarkGeant4/wiki/Running-a-simulation)
 
