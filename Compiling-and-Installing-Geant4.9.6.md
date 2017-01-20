@@ -36,6 +36,8 @@ In your .bashrc under your home directory, append the followings to the end of t
 
 `export G4RADIOACTIVEDATA=/usr/local/share/Geant4-9.6.4/data/RadioactiveDecay3.6`
 
+`export G4NEUTRONHPDATA=/usr/local/share/Geant4-9.6.4/data/G4NDL4.2`
+
 ### Helpful
 Not a necessary variable to have, but it certainly makes building DarkGeant4 easier to manage.
 
