@@ -16,3 +16,5 @@ The table DetectorConfig must always be initialized otherwise DarkGeant4 will ha
 World is a table that must always be defined. Not having a World table will result in DarkGeant4 halting. Elements of World vary in amount depending on the Volume_Type you selected. To see what variables must be defined with regards to your specified volume type. Please see [here]() for more information.
 
 Elements that must always exist are Material, where Material is of string type and is a known material specified in the Materials.lua file. Inside, which should automatically be set to "None" and Position which should remain {0, 0, 0}. Inside and Position are present because of the present design of DarkGeant4. Being a minor issue, this may not be fixed any time soon.
+
+# DetectorComponent_x Under Construction
