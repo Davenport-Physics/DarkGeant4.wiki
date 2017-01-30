@@ -6,7 +6,7 @@
 
 ### Configuration using CMake
 
-While in the Geant4.9.6 working directory
+While in the Geant4.10.3 working directory
 
 `mkdir build`
 
