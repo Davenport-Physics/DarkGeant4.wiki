@@ -28,15 +28,16 @@ If you come across errors during configuration, be sure to have dependencies ins
 
 In your .bashrc under your home directory, append the followings to the end of the file. Be sure to log out and log in after adding this lines! (source .bashrc)
 
-`export G4LEDATA=/usr/local/share/Geant4-9.6.4/data/G4EMLOW6.32`
+`export G4LEDATA=/usr/local/share/Geant4-10.3.0/data/G4EMLOW6.50`
 
-`export G4LEVELGAMMADATA=/usr/local/share/Geant4-9.6.4/data/PhotonEvaporation2.3`
+`export G4LEVELGAMMADATA=/usr/local/share/Geant4-10.3.0/data/PhotonEvaporation4.3`
 
-`export G4SAIDXSDATA=/usr/local/share/Geant4-9.6.4/data/G4SAIDDATA1.1`
+`export G4SAIDXSDATA=/usr/local/share/Geant4-10.3.0/data/G4SAIDDATA1.1`
 
-`export G4RADIOACTIVEDATA=/usr/local/share/Geant4-9.6.4/data/RadioactiveDecay3.6`
+`export G4RADIOACTIVEDATA=/usr/local/share/Geant4-10.3.0/data/RadioactiveDecay5.1`
 
-`export G4NEUTRONHPDATA=/usr/local/share/Geant4-9.6.4/data/G4NDL4.2`
+`export G4NEUTRONHPDATA=/usr/local/share/Geant4-10.3.0/data/G4NDL4.5`
+
 
 ### Helpful
 Not a necessary variable to have, but it certainly makes building DarkGeant4 easier to manage.
