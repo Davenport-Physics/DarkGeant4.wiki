@@ -38,6 +38,10 @@ In your .bashrc under your home directory, append the followings to the end of t
 
 `export G4NEUTRONHPDATA=/usr/local/share/Geant4-10.3.0/data/G4NDL4.5`
 
+`export G4NEUTRONXSDATA=/usr/local/share/Geant4-10.3.0/data/G4NEUTRONXS1.4`
+
+`export G4ENSDFSTATEDATA=/usr/local/share/Geant4-10.3.0/data/G4ENSDFSTATE2.1`
+
 
 ### Helpful
 Not a necessary variable to have, but it certainly makes building DarkGeant4 easier to manage.
