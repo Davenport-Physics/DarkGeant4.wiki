@@ -46,7 +46,7 @@ In your .bashrc under your home directory, append the followings to the end of t
 ### Helpful
 Not a necessary variable to have, but it certainly makes building DarkGeant4 easier to manage.
 
-`export GEANTDIR=/path/to/geant4.9.6.p04`
+`export GEANTDIR=/path/to/geant4.10.3`
 
 
 note, while these variables ought to be set, their paths might vary depending on your system. Be aware of that!
