@@ -67,6 +67,19 @@ Enable [EPEL](https://fedoraproject.org/wiki/EPEL) to get cmake3.x
 
 # Manually install dependencies
 
+## Debian 8 jessie
+
+`sudo apt install
+g++ 
+libx11-dev
+libxmu-dev
+mesa-common-dev
+libgl1-mesa-dev
+libglapi-mesa
+libglu1-mesa-dev
+freeglut3-dev
+libexpat1-dev`
+
 ## Ubuntu 16.04
 
 `sudo apt install 
