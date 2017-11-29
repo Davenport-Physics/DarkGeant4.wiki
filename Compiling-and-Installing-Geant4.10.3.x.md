@@ -102,4 +102,5 @@ mesa-libGLU-devel`
 
 ## Mac OSX
 
+`sudo xcode-select --install` 
 [XQuartz](https://www.xquartz.org/)
