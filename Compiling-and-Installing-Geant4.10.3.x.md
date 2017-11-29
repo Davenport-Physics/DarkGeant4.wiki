@@ -100,3 +100,6 @@ libXmu-devel
 mesa-libGL-devel
 mesa-libGLU-devel`
 
+## Mac OSX
+
+[XQuartz](https://www.xquartz.org/)
