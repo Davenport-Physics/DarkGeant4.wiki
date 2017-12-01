@@ -1,5 +1,5 @@
 
-###[Misc Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/Config.lua)
+### [Misc Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/Config.lua)
 
 ### [Detector and World Volume Configuration](https://github.com/Davenport-Physics/DarkGeant4/wiki/DetectorConfig.lua)
 
