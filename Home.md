@@ -4,7 +4,7 @@ Welcome to the DarkGeant4 wiki!
 
 ### Preparation
 
-[Compiling and Installing Geant4.9.6](https://github.com/Davenport-Physics/DarkGeant4/wiki/Compiling-and-Installing-Geant4.9.6)
+[Compiling and Installing Geant4.10.3](https://github.com/Davenport-Physics/DarkGeant4/wiki/Compiling-and-Installing-Geant4.10.3.x)
 
 [Compiling, installing and basic DarkGeant4 use](https://github.com/Davenport-Physics/DarkGeant4/blob/master/README.md)
 
@@ -20,6 +20,6 @@ Welcome to the DarkGeant4 wiki!
 
 [Forking and Pull Requests](https://github.com/Davenport-Physics/DarkGeant4/wiki/Forking-and-Pull-Requests)
 
-# Future Pages
+# Old Pages
 
-[Compiling and Installing Geant4.10.3](https://github.com/Davenport-Physics/DarkGeant4/wiki/Compiling-and-Installing-Geant4.10.3.x)
+[Compiling and Installing Geant4.9.6](https://github.com/Davenport-Physics/DarkGeant4/wiki/Compiling-and-Installing-Geant4.9.6)
